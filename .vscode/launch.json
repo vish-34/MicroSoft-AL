@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Business Central",
+      "request": "launch",
+      "type": "al",
+      "server": "http://businesscentral.dynamics.com",
+      "serverInstance": "BC",
+      "authentication": "UserPassword",
+      "startupObjectType": "Page",
+      "startupObjectId": 50104,
+      "schemaUpdateMode": "Synchronize",
+      "breakOnError": true,
+      "launchBrowser": true,
+      "tenant": "default"
+    }
+  ]
+}
